@@ -3,7 +3,7 @@ message: "If you use this software or computational data, please cite this repos
 title: "Closed Knight's Tours: Existence and Local Repairability After Two-Square Deletions"
 authors:
   - family-names: Ibragimov
-    given-names: Javahir
+    given-names: Javokhirbek
 type: software
 version: 1.0.0
 license: MIT
